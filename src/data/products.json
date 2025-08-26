@@ -1,0 +1,15 @@
+[
+  {
+    "id": "bfe1b834-f072-4b30-8c9b-713c976ee1d5",
+    "title": "Smartphone XYZ",
+    "description": "Un smartphone de última generación",
+    "code": "PHONE001",
+    "price": 999.99,
+    "status": true,
+    "stock": 1,
+    "category": "Electrónica",
+    "thumbnails": [
+      "imagen1.jpg"
+    ]
+  }
+]

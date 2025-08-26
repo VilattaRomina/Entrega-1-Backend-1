@@ -1,0 +1,15 @@
+[
+  {
+    "id": "e731b9b1-e6dd-4d26-bb63-002205d5bb7b",
+    "products": []
+  },
+  {
+    "id": "214858b2-aa2a-485b-bf6c-27e3bf1f16d3",
+    "products": [
+      {
+        "product": "bfe1b834-f072-4b30-8c9b-713c976ee1d5",
+        "quantity": 1
+      }
+    ]
+  }
+]
